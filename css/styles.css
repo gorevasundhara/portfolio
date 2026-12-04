@@ -292,7 +292,7 @@ button, input, select, textarea {
 /* Hero Section */
 .hero {
   position: relative;
-  padding: 52px 0 60px;
+  padding: 34px 0 46px;
   overflow: hidden;
 }
 .hero-grid-bg {
@@ -309,9 +309,13 @@ button, input, select, textarea {
 .hero-layout {
   position: relative;
   display: grid;
-  grid-template-columns: 1.08fr 0.92fr;
-  gap: 40px;
-  align-items: center;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 32px;
+  align-items: stretch;
+}
+.hero-copy {
+  display: flex;
+  flex-direction: column;
 }
 
 .status-pill {
@@ -401,15 +405,16 @@ button, input, select, textarea {
 .hero-metrics {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 38px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: auto;
+  padding-top: 24px;
 }
 .metric-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 20px 20px;
+  padding: 18px 20px;
   box-shadow: var(--shadow-sm);
 }
 .metric-value {
@@ -443,8 +448,13 @@ button, input, select, textarea {
   color: var(--text-light);
   border: 1px solid var(--dark-border);
   border-radius: var(--radius-lg);
-  padding: 22px;
+  padding: 24px;
   box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+}
+.telemetry-body {
+  flex: 1;
 }
 .profile-spotlight {
   display: flex;
@@ -648,7 +658,7 @@ button, input, select, textarea {
 
 /* Sections */
 .section {
-  padding: 78px 0;
+  padding: 64px 0;
 }
 .section-tinted {
   background: var(--surface-alt);
