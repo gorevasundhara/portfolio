@@ -1,12 +1,12 @@
 window.PORTFOLIO_DATA = {
   perspectives: {
     recruiter: {
-      title: 'Turning <span class="serif-accent">Search Intent</span>, CRM Signals &amp; Consumer Research into Measurable Revenue Growth.',
-      subtitle: 'Digital Marketing Executive &amp; MBA Marketing candidate (<strong>8.37 CGPA</strong>) combining hands-on <strong>SEO (+40% traffic)</strong>, <strong>Social &amp; Campaign Analytics (+35% engagement)</strong>, <strong>Salesforce Marketing Cloud</strong>, and <strong>Power BI</strong> reporting with full-funnel experimentation.'
+      title: 'Growth Marketing Built on <span class="title-accent">Search, CRM &amp; Analytics.</span>',
+      subtitle: 'Digital Marketing Executive and MBA Marketing candidate (8.37 CGPA) driving +40% organic traffic, +35% social engagement, Salesforce Marketing Cloud workflows, and Power BI reporting.'
     },
     brand: {
-      title: 'Building <span class="serif-accent">Compounding Funnels</span> That Connect Acquisition, CRM Retention &amp; BI Attribution.',
-      subtitle: 'From technical content audits and LinkedIn demand generation to Data Extensions segmentation, A/B conversion testing, and executive Power BI dashboards — I design marketing systems built for verifiable ROI.'
+      title: 'Compounding Funnels Across <span class="title-accent">Acquisition, Lifecycle &amp; BI.</span>',
+      subtitle: 'From technical content audits and LinkedIn demand generation to Data Extensions segmentation, A/B conversion testing, and Power BI attribution dashboards built for verifiable ROI.'
     }
   },
 
