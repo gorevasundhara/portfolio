@@ -64,8 +64,8 @@ body {
   font-family: var(--font-sans);
   background: var(--bg);
   color: var(--text);
-  line-height: 1.65;
-  font-size: 15.5px;
+  line-height: 1.7;
+  font-size: 16px;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   font-variant-numeric: tabular-nums;
   overflow-x: hidden;
@@ -74,7 +74,7 @@ body {
 
 h1, h2, h3, h4, h5 {
   font-family: var(--font-display);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
   text-wrap: balance;
 }
 p {
@@ -383,10 +383,10 @@ button, input, select, textarea {
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 3.8vw, 3.15rem);
-  line-height: 1.09;
-  letter-spacing: -0.03em;
-  margin: 14px 0 12px;
+  font-size: clamp(2.15rem, 3.6vw, 3.05rem);
+  line-height: 1.18;
+  letter-spacing: -0.012em;
+  margin: 14px 0 14px;
   font-weight: 700;
 }
 .serif-accent,
@@ -394,17 +394,17 @@ button, input, select, textarea {
   font-family: var(--font-editorial);
   font-style: italic;
   font-weight: 400;
-  font-size: 1.1em;
-  letter-spacing: -0.01em;
+  font-size: 1.08em;
+  letter-spacing: 0;
   color: var(--accent);
 }
 
 .hero-subtitle {
-  font-size: 1.02rem;
-  line-height: 1.62;
+  font-size: 1.1rem;
+  line-height: 1.72;
   color: var(--text-muted);
   max-width: 54ch;
-  margin: 0 0 20px;
+  margin: 0 0 22px;
 }
 
 .hero-cta-row {
@@ -477,12 +477,12 @@ button, input, select, textarea {
   color: var(--text-muted);
 }
 .metric-label {
-  font-size: 0.9rem;
+  font-size: 0.96rem;
   font-weight: 600;
   margin-top: 8px;
 }
 .metric-source {
-  font-size: 0.78rem;
+  font-size: 0.84rem;
   color: var(--text-muted);
   margin-top: 3px;
 }
@@ -568,13 +568,13 @@ button, input, select, textarea {
 }
 .profile-role {
   margin: 4px 0 2px;
-  font-size: 0.83rem;
+  font-size: 0.9rem;
   color: #CBD5E1;
   font-weight: 500;
 }
 .profile-loc {
   margin: 0;
-  font-size: 0.76rem;
+  font-size: 0.82rem;
   color: var(--text-light-muted);
 }
 .telemetry-header {
@@ -638,12 +638,14 @@ button, input, select, textarea {
   padding: 16px;
 }
 .tel-headline {
-  font-size: 0.96rem;
+  font-size: 1.04rem;
   font-weight: 700;
-  margin: 0 0 6px;
+  line-height: 1.35;
+  margin: 0 0 8px;
 }
 .tel-desc {
-  font-size: 0.84rem;
+  font-size: 0.92rem;
+  line-height: 1.62;
   color: var(--text-light-muted);
   margin: 0 0 14px;
 }
@@ -757,17 +759,18 @@ button, input, select, textarea {
 }
 .section-title {
   font-family: var(--font-display);
-  font-size: clamp(1.75rem, 3vw, 2.35rem);
-  font-weight: 800;
-  line-height: 1.18;
+  font-size: clamp(1.75rem, 2.8vw, 2.3rem);
+  font-weight: 700;
+  line-height: 1.24;
   margin: 0 0 12px;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.01em;
 }
 .section-desc {
   max-width: 64ch;
+  font-size: 1.04rem;
   color: var(--text-muted);
   margin: 0;
-  line-height: 1.65;
+  line-height: 1.72;
 }
 
 .sandbox-note {
@@ -893,15 +896,16 @@ button, input, select, textarea {
 }
 .case-title {
   font-family: var(--font-display);
-  font-size: 1.28rem;
+  font-size: 1.32rem;
   font-weight: 700;
-  line-height: 1.32;
+  line-height: 1.36;
+  letter-spacing: -0.008em;
   margin: 0;
 }
 .case-summary {
   color: var(--text-muted);
-  font-size: 0.94rem;
-  line-height: 1.62;
+  font-size: 0.98rem;
+  line-height: 1.68;
   margin: 0;
 }
 .case-kpis {
@@ -997,18 +1001,18 @@ button, input, select, textarea {
 }
 .lab-tab-text strong {
   display: block;
-  font-size: 0.88rem;
-  line-height: 1.3;
+  font-size: 0.92rem;
+  line-height: 1.35;
 }
 .lab-tab-text small {
   display: block;
-  font-size: 0.76rem;
+  font-size: 0.82rem;
   color: var(--text-light-muted);
-  margin-top: 2px;
+  margin-top: 3px;
 }
 
 .lab-panels {
-  padding: 28px;
+  padding: 24px;
 }
 .lab-panel[hidden] {
   display: none;
@@ -1018,17 +1022,19 @@ button, input, select, textarea {
   justify-content: space-between;
   align-items: flex-start;
   gap: 16px;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
   flex-wrap: wrap;
 }
 .lab-panel-header h3 {
-  margin: 0 0 4px;
-  font-size: 1.32rem;
+  margin: 0 0 6px;
+  font-size: 1.35rem;
+  line-height: 1.3;
 }
 .lab-panel-header p {
   margin: 0;
   color: var(--text-light-muted);
-  font-size: 0.92rem;
+  font-size: 0.98rem;
+  line-height: 1.65;
 }
 
 .currency-toggle {
@@ -1296,11 +1302,13 @@ input[type="range"] {
 }
 .ab-verdict-card h4 {
   margin: 0 0 6px;
-  font-size: 1.12rem;
+  font-size: 1.15rem;
+  line-height: 1.32;
 }
 .ab-verdict-card p {
   margin: 0;
-  font-size: 0.88rem;
+  font-size: 0.94rem;
+  line-height: 1.6;
   color: var(--text-light-muted);
 }
 
@@ -1518,10 +1526,13 @@ input[type="range"] {
   font-family: var(--font-display);
   font-size: 1.48rem;
   font-weight: 700;
-  margin: 0 0 6px;
+  line-height: 1.3;
+  margin: 0 0 8px;
 }
 .pb-header p {
   margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.68;
   color: var(--text-muted);
   max-width: 68ch;
 }
@@ -1560,17 +1571,19 @@ input[type="range"] {
   font-weight: 700;
 }
 .pb-card h4 {
-  margin: 4px 0 8px;
-  font-size: 1.02rem;
+  margin: 6px 0 10px;
+  font-size: 1.08rem;
+  line-height: 1.32;
 }
 .pb-card ul {
   margin: 0;
-  padding-left: 17px;
+  padding-left: 18px;
   color: var(--text-muted);
-  font-size: 0.87rem;
+  font-size: 0.94rem;
+  line-height: 1.65;
 }
 .pb-card li {
-  margin-bottom: 5px;
+  margin-bottom: 6px;
 }
 
 /* MarTech Stack */
@@ -1666,12 +1679,14 @@ input[type="range"]::-moz-range-thumb {
   color: var(--cobalt);
 }
 .stack-card h3 {
-  margin: 0 0 6px;
-  font-size: 1.04rem;
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  line-height: 1.32;
 }
 .stack-card p {
-  margin: 0 0 12px;
-  font-size: 0.86rem;
+  margin: 0 0 14px;
+  font-size: 0.94rem;
+  line-height: 1.64;
   color: var(--text-muted);
 }
 .stack-tags {
@@ -1750,23 +1765,25 @@ input[type="range"]::-moz-range-thumb {
   color: var(--accent);
 }
 .timeline-item h4 {
-  margin: 0 0 4px;
-  font-size: 1.06rem;
+  margin: 0 0 5px;
+  font-size: 1.1rem;
+  line-height: 1.32;
 }
 .timeline-org {
   margin: 0 0 10px;
-  font-size: 0.86rem;
+  font-size: 0.92rem;
   color: var(--text-muted);
   font-weight: 600;
 }
 .timeline-bullets {
   margin: 0;
   padding-left: 18px;
-  font-size: 0.88rem;
+  font-size: 0.94rem;
+  line-height: 1.65;
   color: var(--text-muted);
 }
 .timeline-bullets li {
-  margin-bottom: 4px;
+  margin-bottom: 5px;
 }
 .course-chips {
   display: flex;
@@ -1803,12 +1820,14 @@ input[type="range"]::-moz-range-thumb {
   margin-bottom: 6px;
 }
 .cred-card h4 {
-  margin: 0 0 6px;
-  font-size: 1rem;
+  margin: 0 0 8px;
+  font-size: 1.06rem;
+  line-height: 1.34;
 }
 .cred-card p {
   margin: 0;
-  font-size: 0.87rem;
+  font-size: 0.94rem;
+  line-height: 1.65;
   color: var(--text-muted);
 }
 
@@ -1840,12 +1859,14 @@ input[type="range"]::-moz-range-thumb {
   flex-shrink: 0;
 }
 .cert-card h5 {
-  margin: 0 0 3px;
-  font-size: 0.9rem;
+  margin: 0 0 4px;
+  font-size: 0.96rem;
+  line-height: 1.3;
 }
 .cert-card p {
   margin: 0;
-  font-size: 0.78rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
   color: var(--text-muted);
 }
 
@@ -1925,11 +1946,13 @@ input[type="range"]::-moz-range-thumb {
 }
 .contact-form h3 {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: 1.3rem;
+  line-height: 1.3;
 }
 .form-sub {
-  margin: -6px 0 4px;
-  font-size: 0.84rem;
+  margin: -4px 0 4px;
+  font-size: 0.92rem;
+  line-height: 1.55;
   color: var(--text-light-muted);
 }
 .form-actions {
@@ -2029,8 +2052,9 @@ input[type="range"]::-moz-range-thumb {
 }
 .modal-box ul {
   margin: 0;
-  padding-left: 17px;
-  font-size: 0.86rem;
+  padding-left: 18px;
+  font-size: 0.94rem;
+  line-height: 1.65;
 }
 
 /* Responsive Breakpoints */

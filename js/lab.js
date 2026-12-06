@@ -258,9 +258,9 @@
 
     insightEl.innerHTML = `
       <span class="section-eyebrow eyebrow-accent">${m.name}</span>
-      <h4 style="margin:4px 0 10px; font-size:1.08rem;">Cohort Revenue: ₹10,00,000</h4>
-      <p style="margin:0 0 14px; font-size:0.88rem; color:var(--text-light-muted);">${m.summary}</p>
-      <div style="background:#0B1120; border:1px solid var(--dark-border); border-radius:10px; padding:12px; font-size:0.84rem;">
+      <h4 style="margin:4px 0 10px; font-size:1.14rem; line-height:1.3;">Cohort Revenue: ₹10,00,000</h4>
+      <p style="margin:0 0 14px; font-size:0.95rem; line-height:1.65; color:var(--text-light-muted);">${m.summary}</p>
+      <div style="background:#0B1120; border:1px solid var(--dark-border); border-radius:10px; padding:14px; font-size:0.92rem; line-height:1.6;">
         <strong style="color:#34D399; display:block; margin-bottom:4px;">Budget Allocation Takeaway</strong>
         ${m.takeaway}
       </div>

@@ -204,8 +204,8 @@
     const d = c.deepDive;
     modalContent.innerHTML = `
       <span class="section-eyebrow">${c.org} • ${c.role} • ${c.date}</span>
-      <h2 id="modalTitle" style="font-family:var(--font-serif); margin:4px 0 10px; font-size:1.65rem;">${c.title}</h2>
-      <p style="color:var(--text-muted); margin:0 0 14px;"><strong>Context &amp; Challenge:</strong> ${d.situation}</p>
+      <h2 id="modalTitle" style="font-family:var(--font-display); margin:4px 0 12px; font-size:1.6rem; line-height:1.28; letter-spacing:-0.01em;">${c.title}</h2>
+      <p style="color:var(--text-muted); margin:0 0 16px; font-size:0.98rem; line-height:1.68;"><strong>Context &amp; Challenge:</strong> ${d.situation}</p>
       <div class="modal-grid">
         <div class="modal-box">
           <h4>Strategy &amp; Architecture</h4>
