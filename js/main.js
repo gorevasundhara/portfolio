@@ -122,17 +122,20 @@
       ? data.caseStudies
       : data.caseStudies.filter(c => c.categories.includes(filter));
 
-    caseGrid.innerHTML = filtered.map(c => `
+    caseGrid.innerHTML = filtered.map((c, idx) => `
       <article class="case-card">
         <div class="case-top">
-          <span class="case-org">${c.org}</span>
+          <div class="case-org-group">
+            <span class="case-num">0${idx + 1}</span>
+            <span class="case-org">${c.org}</span>
+          </div>
           <span class="case-date">${c.date}</span>
         </div>
         <h3 class="case-title">${c.title}</h3>
         <p class="case-summary">${c.summary}</p>
         <div class="case-kpis">
-          ${c.kpis.map(k => `
-            <div class="case-kpi">
+          ${c.kpis.map((k, kIdx) => `
+            <div class="case-kpi ${kIdx === 0 ? 'kpi-primary' : ''}">
               <strong>${k.value}</strong>
               <span>${k.label}</span>
             </div>
@@ -143,7 +146,8 @@
         </div>
         <div class="case-footer">
           <button type="button" class="btn btn-outline btn-sm open-case-btn" data-case-id="${c.id}">
-            Open Full Case Study Breakdown &rarr;
+            <span>Open Full Case Study</span>
+            <span class="btn-arrow" aria-hidden="true">&rarr;</span>
           </button>
         </div>
       </article>
@@ -259,9 +263,10 @@
       : data.martechStack.filter(s => s.category === filter);
 
     stackGrid.innerHTML = list.map(s => `
-      <article class="stack-card">
+      <article class="stack-card stack-cat-${s.category}">
         <div class="stack-top">
           <span class="stack-badge">${s.status}</span>
+          <span class="stack-cat-dot" aria-hidden="true"></span>
         </div>
         <h3>${s.title}</h3>
         <p>${s.desc}</p>
@@ -331,5 +336,20 @@
       }
       setTimeout(() => { contactFeedback.textContent = ''; }, 3000);
     });
+  }
+
+  /* ---------- Subtle Scroll Reveal Animation ---------- */
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const revealTargets = document.querySelectorAll('.section-head, .case-card, .lab-shell, .playbook-stage, .stack-card, .timeline-item, .cred-card, .cert-card');
+    revealTargets.forEach(el => el.classList.add('reveal-item'));
+    const io = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
+    revealTargets.forEach(el => io.observe(el));
   }
 })();
