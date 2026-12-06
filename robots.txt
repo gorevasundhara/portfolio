@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gorevasundhara.github.io/portfolio/sitemap.xml
+Sitemap: https://vasundhara-gore.in/sitemap.xml

@@ -53,9 +53,16 @@ git push -u origin main
 
 ---
 
-## Post-Publish Verification
+## Custom Domain Setup (`vasundhara-gore.in`)
 
-1. Once pushed, go to `https://github.com/gorevasundhara/portfolio/settings/pages`.
-2. Under **Build and deployment → Source**, choose **GitHub Actions** (uses `.github/workflows/deploy.yml`) or **Deploy from a branch (`main` / `/ (root)`)**.
-3. Your site will be live at **`https://gorevasundhara.github.io/portfolio/`** (`sitemap.xml`, `robots.txt`, canonical URLs, and Open Graph tags are already pre-configured for this exact URL).
-4. Test your live URL with Google's **Rich Results Test** to verify the embedded `ProfilePage` / `Person` JSON-LD schema, and add the link to your LinkedIn Featured section!
+This repository includes a `CNAME` file configured for **`vasundhara-gore.in`**, and all canonical, Open Graph, JSON-LD, `robots.txt`, and `sitemap.xml` URLs point to `https://vasundhara-gore.in/`.
+
+1. At your domain registrar's DNS settings for `vasundhara-gore.in`, add:
+   - **4 `A` records** for `@` (apex domain) pointing to GitHub Pages:
+     - `185.199.108.153`
+     - `185.199.109.153`
+     - `185.199.110.153`
+     - `185.199.111.153`
+   - **1 `CNAME` record** for `www` pointing to `gorevasundhara.github.io`
+2. Open `https://github.com/gorevasundhara/portfolio/settings/pages`, enter **`vasundhara-gore.in`** under **Custom domain**, click **Save**, and check **Enforce HTTPS** once DNS verification passes.
+3. Test your live URL with Google's **Rich Results Test** to verify the embedded `ProfilePage` / `Person` JSON-LD schema, and add the link to your LinkedIn Featured section!
