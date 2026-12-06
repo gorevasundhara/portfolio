@@ -1,12 +1,34 @@
 window.PORTFOLIO_DATA = {
   perspectives: {
     recruiter: {
+      status: 'Pune, India &middot; Open to Digital Marketing &amp; Growth Roles',
       title: 'Growth Marketing Built on <span class="title-accent">Search, CRM &amp; Analytics.</span>',
-      subtitle: 'Digital Marketing Executive and MBA Marketing candidate (8.37 CGPA) driving +40% organic traffic, +35% social engagement, Salesforce Marketing Cloud workflows, and Power BI reporting.'
+      subtitle: 'Digital Marketing Executive and MBA Marketing candidate (8.37 CGPA) driving +40% organic traffic, +35% social engagement, Salesforce Marketing Cloud workflows, and Power BI reporting.',
+      primaryCta: { text: 'View Case Studies', href: '#case-studies' },
+      secondaryCta: { text: 'Open Marketing Lab', href: '#marketing-lab' },
+      tertiaryCta: { text: 'Printable CV &rarr;', href: './resume.html' },
+      defaultPillar: 'seo',
+      contactEyebrow: 'Hiring &amp; Career Inquiries',
+      contactTitle: 'Hiring for a Digital Marketing, CRM, or Growth Role?',
+      contactDesc: 'Looking for a data-driven marketer combining hands-on SEO (+40% traffic), Salesforce Marketing Cloud, A/B experimentation, and Power BI reporting? Reach out directly below.',
+      contactFormTitle: 'Send an Interview or Role Brief',
+      contactFormSub: 'Share role scope, team structure, or interview availability.',
+      defaultTopic: 'Full-Time Digital Marketing / Growth Role'
     },
     brand: {
+      status: 'Pune, India &middot; Available for Growth Strategy, Audits &amp; Campaigns',
       title: 'Compounding Funnels Across <span class="title-accent">Acquisition, Lifecycle &amp; BI.</span>',
-      subtitle: 'From technical content audits and LinkedIn demand generation to Data Extensions segmentation, A/B conversion testing, and Power BI attribution dashboards built for verifiable ROI.'
+      subtitle: 'From technical content audits and LinkedIn demand generation to Data Extensions segmentation, A/B conversion testing, and Power BI attribution dashboards built for verifiable ROI.',
+      primaryCta: { text: 'Launch Strategy Calculators', href: '#marketing-lab' },
+      secondaryCta: { text: 'Explore Growth Playbooks', href: '#playbooks' },
+      tertiaryCta: { text: 'Request Growth Audit &rarr;', href: '#contact' },
+      defaultPillar: 'analytics',
+      contactEyebrow: 'Pipeline &amp; Brand Growth',
+      contactTitle: 'Ready to Scale Your Organic, Paid &amp; Lifecycle Growth?',
+      contactDesc: 'Whether you need stronger organic search pipeline, cleaner CRM lead nurturing, or executive Power BI attribution, let&rsquo;s map out your next 90 days of growth.',
+      contactFormTitle: 'Request a Growth Audit or Campaign Brief',
+      contactFormSub: 'Share your funnel goals, target channels, and campaign timeline.',
+      defaultTopic: 'Freelance / Consulting Growth Audit'
     }
   },
 

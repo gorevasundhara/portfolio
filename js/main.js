@@ -56,17 +56,65 @@
   }, { passive: true });
 
   /* ---------- Audience Perspective Switcher ---------- */
+  const heroStatusText = document.getElementById('heroStatusText');
   const heroTitle = document.getElementById('heroTitle');
   const heroSubtitle = document.getElementById('heroSubtitle');
+  const heroPrimaryCta = document.getElementById('heroPrimaryCta');
+  const heroSecondaryCta = document.getElementById('heroSecondaryCta');
+  const heroTertiaryCta = document.getElementById('heroTertiaryCta');
+  const contactEyebrow = document.getElementById('contactEyebrow');
+  const contactTitle = document.getElementById('contactTitle');
+  const contactDesc = document.getElementById('contactDesc');
+  const contactFormTitle = document.getElementById('contactFormTitle');
+  const contactFormSub = document.getElementById('contactFormSub');
+  const contactTopicSelect = document.getElementById('cTopic');
+
+  function activateTelemetryTab(pillarKey) {
+    document.querySelectorAll('.telemetry-tab').forEach(t => {
+      const match = t.dataset.pillar === pillarKey;
+      t.classList.toggle('active', match);
+      t.setAttribute('aria-selected', String(match));
+    });
+    renderTelemetry(pillarKey);
+  }
+
+  function applyPerspective(key) {
+    const p = data.perspectives[key];
+    if (!p) return;
+    if (heroStatusText) heroStatusText.innerHTML = p.status;
+    if (heroTitle) heroTitle.innerHTML = p.title;
+    if (heroSubtitle) heroSubtitle.innerHTML = p.subtitle;
+
+    if (heroPrimaryCta && p.primaryCta) {
+      heroPrimaryCta.textContent = p.primaryCta.text;
+      heroPrimaryCta.setAttribute('href', p.primaryCta.href);
+    }
+    if (heroSecondaryCta && p.secondaryCta) {
+      heroSecondaryCta.textContent = p.secondaryCta.text;
+      heroSecondaryCta.setAttribute('href', p.secondaryCta.href);
+    }
+    if (heroTertiaryCta && p.tertiaryCta) {
+      heroTertiaryCta.innerHTML = p.tertiaryCta.text;
+      heroTertiaryCta.setAttribute('href', p.tertiaryCta.href);
+    }
+
+    if (p.defaultPillar) activateTelemetryTab(p.defaultPillar);
+
+    if (contactEyebrow) contactEyebrow.innerHTML = p.contactEyebrow;
+    if (contactTitle) contactTitle.innerHTML = p.contactTitle;
+    if (contactDesc) contactDesc.innerHTML = p.contactDesc;
+    if (contactFormTitle) contactFormTitle.textContent = p.contactFormTitle;
+    if (contactFormSub) contactFormSub.textContent = p.contactFormSub;
+    if (contactTopicSelect && p.defaultTopic) {
+      contactTopicSelect.value = p.defaultTopic;
+    }
+  }
+
   document.querySelectorAll('.perspective-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.perspective-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      const p = data.perspectives[btn.dataset.perspective];
-      if (p && heroTitle && heroSubtitle) {
-        heroTitle.innerHTML = p.title;
-        heroSubtitle.innerHTML = p.subtitle;
-      }
+      applyPerspective(btn.dataset.perspective);
     });
   });
 
@@ -98,17 +146,9 @@
   }
 
   document.querySelectorAll('.telemetry-tab').forEach(tab => {
-    tab.addEventListener('click', () => {
-      document.querySelectorAll('.telemetry-tab').forEach(t => {
-        t.classList.remove('active');
-        t.setAttribute('aria-selected', 'false');
-      });
-      tab.classList.add('active');
-      tab.setAttribute('aria-selected', 'true');
-      renderTelemetry(tab.dataset.pillar);
-    });
+    tab.addEventListener('click', () => activateTelemetryTab(tab.dataset.pillar));
   });
-  renderTelemetry('seo');
+  applyPerspective('recruiter');
 
   /* ---------- Case Studies Grid & Deep-Dive Modal ---------- */
   const caseGrid = document.getElementById('caseGrid');
